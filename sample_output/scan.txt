@@ -1,0 +1,58 @@
+
+───────────────────────────────────── Wheel Scanner — Cash-Secured Put Candidates ──────────────────────────────────────
+
+╭────────┬─────────┬─────────┬────────────┬─────┬────────┬────────┬─────────┬───────┬─────────┬───────╮
+│ Ticker │   Price │  Strike │ Expiry     │ DTE │ Yield% │  Delta │ Theta/d │   IV% │ IV Rank │ Flags │
+├────────┼─────────┼─────────┼────────────┼─────┼────────┼────────┼─────────┼───────┼─────────┼───────┤
+│ RKLB   │  127.31 │  115.00 │ 2026-06-26 │  36 │   95.0 │ -0.312 │  -0.197 │ 103.1 │     N/A │ —     │
+│ AMD    │  414.05 │  380.00 │ 2026-06-26 │  36 │   51.0 │ -0.293 │  -0.385 │  64.7 │     N/A │ —     │
+│ HOOD   │   74.16 │   70.00 │ 2026-06-26 │  36 │   50.7 │ -0.331 │  -0.063 │  56.7 │     N/A │ ▼RED  │
+│ MSTR   │  164.63 │  150.00 │ 2026-06-26 │  36 │   48.3 │ -0.280 │  -0.150 │  64.5 │     N/A │ —     │
+│ COIN   │  193.45 │  175.00 │ 2026-06-26 │  36 │   47.8 │ -0.272 │  -0.177 │  65.9 │     N/A │ —     │
+│ PLTR   │  135.26 │  127.00 │ 2026-06-26 │  36 │   35.3 │ -0.300 │  -0.092 │  47.6 │     N/A │ —     │
+│ SOFI   │   15.23 │   14.00 │ 2026-06-26 │  36 │   34.8 │ -0.264 │  -0.011 │  51.2 │     N/A │ ▼RED  │
+│ TSLA   │  404.11 │  380.00 │ 2026-06-26 │  36 │   31.3 │ -0.289 │  -0.242 │  42.7 │     N/A │ —     │
+│ AAPL   │  298.97 │  290.00 │ 2026-06-26 │  36 │   17.4 │ -0.307 │  -0.097 │  23.7 │     N/A │ —     │
+╰────────┴─────────┴─────────┴────────────┴─────┴────────┴────────┴─────────┴───────┴─────────┴───────╯
+
+9 candidate(s) found. Sorted by: annualized_yield. IV Rank shows N/A until 30 days of data are cached.
+
+──────────────────────────────────────────────── News-Check Questions ────────────────────────────────────────────────
+Event risks the model cannot see; check them with any news or search tool.
+
+── RKLB ──
+Search news for RKLB from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $115.0 put expiring 2026-06-26?
+
+── AMD ──
+Search news for AMD from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, lawsuits,
+or analyst downgrades? What would these mean for a $380.0 put expiring 2026-06-26?
+
+── HOOD ──
+Search news for HOOD from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $70.0 put expiring 2026-06-26?
+
+── MSTR ──
+Search news for MSTR from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $150.0 put expiring 2026-06-26?
+
+── COIN ──
+Search news for COIN from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $175.0 put expiring 2026-06-26?
+
+── PLTR ──
+Search news for PLTR from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $127.0 put expiring 2026-06-26?
+
+── SOFI ──
+Search news for SOFI from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $14.0 put expiring 2026-06-26?
+
+── TSLA ──
+Search news for TSLA from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $380.0 put expiring 2026-06-26?
+
+── AAPL ──
+Search news for AAPL from the last 7 days. Is there an earnings date before 2026-06-26? Any negative catalysts, 
+lawsuits, or analyst downgrades? What would these mean for a $290.0 put expiring 2026-06-26?
+

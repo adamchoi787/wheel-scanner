@@ -1,0 +1,129 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Wheel Scanner — Configuration
+# Edit this file to customise the scanner. No code changes needed.
+# ─────────────────────────────────────────────────────────────────────────────
+
+scan:
+  target_dte: 45          # target days-to-expiry
+  dte_window: 14          # accept expiries within ±dte_window of target
+  delta_min: -0.35        # lower bound of the delta target range
+  delta_max: -0.25        # upper bound of the delta target range
+  min_annualized_yield: 15.0   # minimum annualised return (%)
+  min_open_interest: 100  # minimum OI — filters illiquid strikes
+
+filters:
+  skip_earnings_in_window: true   # skip tickers with earnings before expiry
+  min_options_volume: 300         # minimum total options volume on nearest expiry
+
+risk:
+  # Update this when the Fed moves rates. Current: ~4.3% (May 2026)
+  risk_free_rate: 0.043
+
+output:
+  sort_by: annualized_yield   # options: annualized_yield | delta | iv_rank | dte
+  show_research_prompts: true   # print news-check questions for each candidate
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Universe seed list (~80 tickers).
+# The scanner filters this list live by min_options_volume above.
+# Add or remove names freely — keep to liquid, optionable US equities/ETFs.
+# ─────────────────────────────────────────────────────────────────────────────
+universe:
+  tickers:
+    # ── Mega-cap tech ──────────────────────────────────────────────────────
+    - AAPL
+    - MSFT
+    - NVDA
+    - AMZN
+    - GOOGL
+    - META
+    - TSLA
+    - AVGO
+    - AMD
+    - INTC
+    - QCOM
+    - MU
+    - CRM
+    - ORCL
+    - ADBE
+    - NFLX
+    - IBM
+    - CSCO
+    - NOW
+
+    # ── Financials ─────────────────────────────────────────────────────────
+    - JPM
+    - BAC
+    - WFC
+    - GS
+    - MS
+    - C
+    - BLK
+    - AXP
+    - V
+    - MA
+
+    # ── Healthcare ─────────────────────────────────────────────────────────
+    - JNJ
+    - PFE
+    - ABBV
+    - MRK
+    - LLY
+    - GILD
+    - BMY
+    - UNH
+
+    # ── Consumer & Retail ──────────────────────────────────────────────────
+    - WMT
+    - HD
+    - TGT
+    - COST
+    - MCD
+    - SBUX
+    - NKE
+    - PG
+    - KO
+    - PEP
+
+    # ── Energy & Industrials ───────────────────────────────────────────────
+    - XOM
+    - CVX
+    - COP
+    - SLB
+    - GE
+    - CAT
+    - BA
+
+    # ── Popular / high-IV retail names ────────────────────────────────────
+    - PLTR
+    - SOFI
+    - MSTR
+    - COIN
+    - HOOD
+    - RKLB
+    - F
+    - CCL
+    - AAL
+    - GME
+    - AMC
+    - RIVN
+    - LCID
+    - SNAP
+    - UBER
+    - LYFT
+    - ABNB
+    - RBLX
+    - DKNG
+    - PENN
+
+    # ── Liquid ETFs ────────────────────────────────────────────────────────
+    - SPY
+    - QQQ
+    - IWM
+    - GLD
+    - TLT
+    - XLF
+    - XLE
+    - XLK
+    - EEM
+    - ARKK

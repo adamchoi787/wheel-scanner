@@ -1,0 +1,7 @@
+yfinance==1.1.0
+pandas==3.0.0
+numpy==2.4.2
+py_vollib==1.0.1
+scipy==1.17.0
+rich==15.0.0
+PyYAML==6.0.3
